@@ -308,7 +308,7 @@ Antes de testar o reconhecimento, cadastre os dados na ordem:
 
 ## Autores
 
-Desenvolvido como TCC — Faculdade Einstein  
+Desenvolvido como TCC — Faculdade Einstein
 Backend Java: Vitor Hugo André Pinto Ré
 App Mobile: Vitor Antiqueira dos Santos
 App Android (UniFace): desenvolvido com Kotlin, CameraX e ML Kit
